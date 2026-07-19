@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Vertebrae Co. | Red Light Therapy & Orthopedic Support for You and Your Pet</title>
+<meta name="description" content="Medical-grade 660nm/850nm red light therapy wraps and orthopedic pet feeders built for structural health. Vet-approved joint pain relief for dogs, cats, and their humans. 60-day risk-free trial.">
+<meta name="keywords" content="red light therapy for dogs, infrared therapy wrap for pets, orthopedic dog feeder, elevated pet feeder, dog arthritis relief, pet joint pain relief, red light therapy wrap, near infrared light therapy, senior dog mobility">
+<link rel="canonical" href="https://thevertebraeco.com/">
+<meta property="og:title" content="The Vertebrae Co. | Structural Health, From Spine to Paw">
+<meta property="og:description" content="Vet-approved red light therapy and orthopedic feeding solutions for aging pets and the humans who love them.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..900&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"OnlineStore",
+  "name":"The Vertebrae Co.",
+  "description":"Medical-grade red light therapy and orthopedic pet feeders for structural health.",
+  "url":"https://thevertebraeco.com/"
+}
+</script>
+<style>
+/* ============================================================
+   THE VERTEBRAE CO. — Design System
+   Tokens: ink #16151A / bone #F3EEE4 / bone-dim #EAE2D2 /
+           red #E23E32 / red-deep #A82B21 / sage #5F6E55 /
+           sage-dim #DDE2D3 / gold #B9924F
+   Display: Fraunces · Body: Inter · Spec/mono: IBM Plex Mono
+   Signature: "The Vertebrae Line" — a segmented spine motif used
+   as divider + functional quiz progress indicator.
+   ============================================================ */
+
+:root{
+  --ink:#16151A;
+  --ink-70:rgba(22,21,26,.7);
+  --ink-45:rgba(22,21,26,.45);
+  --bone:#F3EEE4;
+  --bone-dim:#EAE2D2;
+  --bone-line:rgba(22,21,26,.12);
+  --paper:#FBF9F4;
+  --red:#E23E32;
+  --red-deep:#A82B21;
+  --red-glow:rgba(226,62,50,.18);
+  --sage:#5F6E55;
+  --sage-dim:#DDE2D3;
+  --gold:#B9924F;
+  --white:#FFFDF8;
+  --radius-s:6px;
+  --radius-m:14px;
+  --radius-l:28px;
+  --shadow-card:0 1px 2px rgba(22,21,26,.06), 0 12px 24px -12px rgba(22,21,26,.18);
+  --ease:cubic-bezier(.22,.68,0,1);
+}
+
+*,*::before,*::after{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto;}
+  *{animation-duration:.001ms !important; animation-iteration-count:1 !important; transition-duration:.001ms !important; scroll-behavior:auto !important;}
+}
+body{
+  margin:0;
+  background:var(--bone);
+  color:var(--ink);
+  font-family:'Inter',system-ui,sans-serif;
+  font-size:16px;
+  line-height:1.5;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block;}
+a{color:inherit;text-decoration:none;}
+h1,h2,h3,h4{font-family:'Fraunces',serif;margin:0;font-weight:600;letter-spacing:-.01em;}
+p{margin:0;}
+ul{margin:0;padding:0;list-style:none;}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit;}
+input,select{font-family:inherit;}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px;}
+
+.mono{font-family:'IBM Plex Mono',monospace;letter-spacing:.02em;}
+.eyebrow{
+  font-family:'IBM Plex Mono',monospace;
+  font-size:11.5px;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:var(--red-deep);
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+}
+.eyebrow::before{content:"";width:16px;height:1px;background:var(--red);display:inline-block;}
+.eyebrow.sage{color:var(--sage);}
+.eyebrow.sage::before{background:var(--sage);}
+
+.wrap{max-width:1240px;margin:0 auto;padding:0 32px;}
+@media (max-width:640px){.wrap{padding:0 20px;}}
+
+/* ---------- Announcement bar ---------- */
+.announce{
+  background:var(--ink);
+  color:var(--bone);
+  text-align:center;
+  font-family:'IBM Plex Mono',monospace;
+  font-size:12px;
+  letter-spacing:.06em;
+  padding:9px 16px;
+}
+.announce b{color:var(--red);}
+
+/* ---------- Header ---------- */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(243,238,228,.88);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--bone-line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:16px 32px;max-width:1240px;margin:0 auto;
+}
+.logo{
+  font-family:'Fraunces',serif;font-weight:700;font-size:19px;letter-spacing:.01em;
+  display:flex;align-items:center;gap:9px;
+}
+.logo .mark{width:22px;height:22px;flex:none;}
+.navlinks{display:flex;gap:34px;align-items:center;}
+.navlinks a{font-size:13.5px;font-weight:500;color:var(--ink-70);transition:color .2s;}
+.navlinks a:hover{color:var(--red);}
+.navcta{display:flex;align-items:center;gap:18px;}
+.icon-btn{width:20px;height:20px;color:var(--ink);}
+.burger{display:none;}
+@media (max-width:860px){
+  .navlinks{display:none;}
+  .burger{display:block;}
+}
+
+/* ---------- Buttons ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:15px 28px;border-radius:999px;font-weight:600;font-size:14.5px;
+  transition:transform .25s var(--ease), box-shadow .25s var(--ease), background .2s;
+  white-space:nowrap;
+}
+.btn-primary{background:var(--red);color:var(--white);box-shadow:0 10px 24px -10px rgba(226,62,50,.55);}
+.btn-primary:hover{background:var(--red-deep);transform:translateY(-2px);}
+.btn-ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink);}
+.btn-ghost:hover{background:var(--ink);color:var(--bone);}
+.btn-light{background:var(--white);color:var(--ink);}
+.btn-light:hover{transform:translateY(-2px);}
+.btn-sage{background:var(--sage);color:var(--white);}
+.btn-sage:hover{background:#4c5945;transform:translateY(-2px);}
+.btn-block{width:100%;}
+.btn-sm{padding:11px 18px;font-size:13px;}
+
+/* ---------- Vertebrae Line (signature divider) ---------- */
+.spine-divider{display:flex;align-items:center;justify-content:center;gap:6px;padding:6px 0;}
+.spine-divider .disc{width:9px;height:9px;border-radius:50%;background:var(--ink);opacity:.15;}
+.spine-divider .disc.on{background:var(--red);opacity:1;}
+.spine-divider .bone-link{width:20px;height:2px;background:var(--ink);opacity:.12;}
+
+/* ---------- Sections ---------- */
+section{padding:96px 0;}
+@media (max-width:640px){section{padding:64px 0;}}
+.section-dark{background:var(--ink);color:var(--bone);}
+.section-dark .eyebrow{color:var(--red);}
+.section-sage{background:var(--sage-dim);}
+.section-paper{background:var(--paper);}
+
+.section-head{max-width:640px;margin-bottom:52px;}
+.section-head h2{font-size:clamp(28px,4vw,42px);margin-top:14px;}
+.section-head p{margin-top:16px;color:var(--ink-70);font-size:16.5px;line-height:1.6;}
+.section-dark .section-head p{color:rgba(243,238,228,.72);}
+.center{text-align:center;margin-left:auto;margin-right:auto;}
+
+/* ---------- Hero ---------- */
+.hero{padding:56px 0 0;}
+.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:0;align-items:stretch;}
+.hero-copy{padding:40px 32px 56px;display:flex;flex-direction:column;justify-content:center;}
+.hero-copy h1{font-size:clamp(38px,5.4vw,68px);line-height:1.02;margin-top:18px;}
+.hero-copy h1 em{font-style:italic;color:var(--red);}
+.hero-copy .sub{margin-top:22px;font-size:18px;color:var(--ink-70);max-width:480px;line-height:1.55;}
+.hero-ctas{display:flex;gap:14px;margin-top:34px;flex-wrap:wrap;}
+.trust-row{display:flex;gap:22px;flex-wrap:wrap;margin-top:38px;font-size:12.5px;font-family:'IBM Plex Mono',monospace;color:var(--ink-70);}
+.trust-row span{display:flex;align-items:center;gap:7px;}
+.hero-media{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:var(--ink);}
+.hero-media .cell{position:relative;overflow:hidden;min-height:260px;}
+.hero-media img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;}
+.hero-media .tag{
+  position:absolute;bottom:14px;left:14px;background:rgba(22,21,26,.72);color:#fff;
+  font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.06em;
+  padding:6px 10px;border-radius:999px;backdrop-filter:blur(4px);
+}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-media{grid-template-columns:1fr 1fr;}
+}
+
+/* ---------- Pillar cards ---------- */
+.pillars{display:grid;grid-template-columns:1fr 1fr;gap:24px;}
+.pillar-card{
+  background:var(--white);border-radius:var(--radius-l);padding:40px;
+  box-shadow:var(--shadow-card);position:relative;overflow:hidden;
+}
+.pillar-card .num{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--ink-45);}
+.pillar-card h3{font-size:26px;margin-top:14px;}
+.pillar-card p{margin-top:12px;color:var(--ink-70);line-height:1.6;}
+.pillar-card .spec-row{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap;}
+.spec-chip{
+  font-family:'IBM Plex Mono',monospace;font-size:11.5px;background:var(--bone-dim);
+  padding:6px 11px;border-radius:999px;color:var(--ink-70);
+}
+@media (max-width:760px){.pillars{grid-template-columns:1fr;}}
+
+/* ---------- Product grid / cards ---------- */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:26px;}
+@media (max-width:900px){.grid-3{grid-template-columns:1fr 1fr;}}
+@media (max-width:640px){.grid-3,.grid-2{grid-template-columns:1fr;}}
+
+.prod-card{background:var(--white);border-radius:var(--radius-m);overflow:hidden;box-shadow:var(--shadow-card);transition:transform .3s var(--ease);}
+.prod-card:hover{transform:translateY(-4px);}
+.prod-card .thumb{aspect-ratio:1/1;overflow:hidden;position:relative;background:var(--bone-dim);}
+.prod-card .thumb img{width:100%;height:100%;object-fit:cover;}
+.prod-card .badge{position:absolute;top:12px;left:12px;background:var(--red);color:#fff;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.06em;padding:5px 9px;border-radius:999px;}
+.prod-card .body{padding:20px 22px 24px;}
+.prod-card .name{font-family:'Fraunces',serif;font-size:19px;font-weight:600;}
+.prod-card .tagline{color:var(--ink-70);font-size:13.5px;margin-top:5px;}
+.prod-card .price-row{display:flex;align-items:center;justify-content:space-between;margin-top:16px;}
+.prod-card .price{font-family:'IBM Plex Mono',monospace;font-weight:600;font-size:15px;}
+
+/* ---------- Stat strip ---------- */
+.stat-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(243,238,228,.14);border-top:1px solid rgba(243,238,228,.14);border-bottom:1px solid rgba(243,238,228,.14);}
+.stat{background:var(--ink);padding:34px 20px;text-align:center;}
+.stat .n{font-family:'Fraunces',serif;font-size:clamp(28px,3vw,40px);color:var(--red);}
+.stat .l{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:rgba(243,238,228,.6);margin-top:6px;}
+@media (max-width:760px){.stat-strip{grid-template-columns:1fr 1fr;}}
+
+/* ---------- Testimonials ---------- */
+.testi-track{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+@media (max-width:900px){.testi-track{grid-template-columns:1fr 1fr;}}
+@media (max-width:640px){.testi-track{grid-template-columns:1fr;}}
+.testi{background:var(--white);border-radius:var(--radius-m);padding:28px;box-shadow:var(--shadow-card);}
+.testi .stars{color:var(--red);letter-spacing:2px;font-size:14px;}
+.testi p{margin-top:14px;font-size:15px;line-height:1.6;color:var(--ink);}
+.testi .who{margin-top:16px;font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:var(--ink-45);}
+
+/* ---------- Footer ---------- */
+footer{background:var(--ink);color:rgba(243,238,228,.82);padding:72px 0 28px;}
+.foot-grid{display:grid;grid-template-columns:1.4fr repeat(4,1fr);gap:32px;}
+.foot-grid h5{font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:rgba(243,238,228,.5);margin-bottom:16px;}
+.foot-grid a{display:block;font-size:13.5px;padding:6px 0;color:rgba(243,238,228,.78);}
+.foot-grid a:hover{color:var(--red);}
+.foot-bottom{border-top:1px solid rgba(243,238,228,.14);margin-top:52px;padding-top:24px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:12px;color:rgba(243,238,228,.45);font-family:'IBM Plex Mono',monospace;}
+@media (max-width:900px){.foot-grid{grid-template-columns:1fr 1fr;}}
+
+/* ---------- Newsletter ---------- */
+.newsletter{background:var(--red);color:var(--white);border-radius:var(--radius-l);padding:52px;display:flex;align-items:center;justify-content:space-between;gap:32px;flex-wrap:wrap;}
+.newsletter h3{font-size:28px;max-width:380px;}
+.nform{display:flex;gap:10px;flex:1;min-width:280px;max-width:420px;}
+.nform input{flex:1;padding:14px 18px;border-radius:999px;border:none;font-size:14px;}
+.nform button{background:var(--ink);color:#fff;padding:14px 22px;border-radius:999px;font-weight:600;font-size:13.5px;}
+
+/* ---------- Utility fade-in ---------- */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s var(--ease), transform .7s var(--ease);}
+.reveal.in{opacity:1;transform:none;}
+
+/* ---------- Breadcrumb ---------- */
+.crumb{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--ink-45);padding:22px 0 0;}
+.crumb a:hover{color:var(--red);}
+
+</style>
+</head>
+<body>
+
+<div class="announce">FREE SHIPPING OVER $75 &nbsp;·&nbsp; <b>60-DAY RISK-FREE TRIAL</b> &nbsp;·&nbsp; VET-APPROVED &amp; TESTED</div>
+
+<header class="site">
+  <nav class="nav">
+    <a href="index.html" class="logo">
+      <svg class="mark" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="3" r="2.4" fill="#E23E32"/><circle cx="12" cy="9.4" r="2.4" fill="#16151A"/><circle cx="12" cy="15.8" r="2.4" fill="#16151A"/><circle cx="12" cy="22" r="1.7" fill="#16151A"/><line x1="12" y1="5.4" x2="12" y2="7" stroke="#16151A" stroke-width="1.4"/><line x1="12" y1="11.8" x2="12" y2="13.4" stroke="#16151A" stroke-width="1.4"/></svg>
+      THE VERTEBRAE CO.
+    </a>
+    <div class="navlinks">
+      <a href="pet-longevity-routine.html">Pet Longevity Routine</a>
+      <a href="index.html#human">Human Recovery</a>
+      <a href="index.html#bundles">Bundles</a>
+      <a href="about-us.html">Our Story</a>
+      <a href="pet-longevity-routine.html#faq">FAQ</a>
+    </div>
+    <div class="navcta">
+      <svg class="icon-btn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.6" y2="16.6"/></svg>
+      <svg class="icon-btn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 8h12l-1 12H7L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+    </div>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow">660NM RED &nbsp;+&nbsp; 850NM NEAR-INFRARED</span>
+      <h1>Structural health,<br>from <em>spine</em> to paw.</h1>
+      <p class="sub">Medical-grade red light therapy and ergonomic feeding systems designed around one idea: good health starts from the core. Built for aging bodies — yours, and the four-legged one asleep on your couch.</p>
+      <div class="hero-ctas">
+        <a href="pet-longevity-routine.html" class="btn btn-primary">Shop the Pet Longevity Routine</a>
+        <a href="about-us.html" class="btn btn-ghost">Our Story</a>
+      </div>
+      <div class="trust-row">
+        <span>🩺 VET-APPROVED &amp; TESTED</span>
+        <span>🛡️ 60-DAY RISK-FREE TRIAL</span>
+        <span>🚚 FREE SHIPPING $75+</span>
+      </div>
+    </div>
+    <div class="hero-media">
+      <div class="cell">
+        <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&w=900&q=70" alt="Senior dog resting comfortably while wearing a red light therapy wrap on its lower back">
+        <span class="tag">Pet Red-Light Therapy Wrap</span>
+      </div>
+      <div class="cell">
+        <img src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?auto=format&fit=crop&w=900&q=70" alt="Dog eating comfortably from an elevated orthopedic pet feeder with a straight spine">
+        <span class="tag">Orthopedic Pet Feeder</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="spine-divider" aria-hidden="true">
+  <div class="disc"></div><div class="bone-link"></div><div class="disc on"></div><div class="bone-link"></div><div class="disc"></div><div class="bone-link"></div><div class="disc on"></div><div class="bone-link"></div><div class="disc"></div>
+</div>
+
+<!-- TWO PILLARS -->
+<section class="section-paper">
+  <div class="wrap">
+    <div class="section-head center">
+      <span class="eyebrow">OUR APPROACH</span>
+      <h2>Two bodies. One philosophy.</h2>
+      <p>Your pets share our homes, our couches, and our lives — but they suffer from silent joint strain every single day and can't tell us about it. We build around two pillars of anatomical support.</p>
+    </div>
+    <div class="pillars">
+      <div class="pillar-card reveal">
+        <span class="num">PILLAR 01 — FOR YOU</span>
+        <h3>Deep Joint &amp; Muscle Recovery</h3>
+        <p>Our Infrared &amp; Red-Light Therapy Wraps use targeted 660nm red light and 850nm near-infrared light to reach deep into tissue — medical-grade technology built into a wrap comfortable enough for everyday wear. It eases inflammation, speeds healing, and helps you get your mobility back.</p>
+        <div class="spec-row">
+          <span class="spec-chip">660NM RED LIGHT</span>
+          <span class="spec-chip">850NM NIR</span>
+          <span class="spec-chip">FLEXIBLE MEDICAL LED</span>
+        </div>
+      </div>
+      <div class="pillar-card reveal">
+        <span class="num">PILLAR 02 — FOR YOUR PET</span>
+        <h3>Ergonomic Pet Health</h3>
+        <p>Our signature Orthopedic Pet Feeders are engineered with precise elevations and custom tilts. By raising food to a natural standing height, they take pressure off the cervical spine, improve digestion, and protect joints from long-term arthritis.</p>
+        <div class="spec-row">
+          <span class="spec-chip">CUSTOM TILT &amp; HEIGHT</span>
+          <span class="spec-chip">NON-TOXIC MATERIALS</span>
+          <span class="spec-chip">VET-DESIGNED</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED BUNDLE -->
+<section id="bundles">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">BEST SELLER</span>
+      <h2>Shop the Pet Longevity Routine</h2>
+      <p>A two-step daily ecosystem — not separate gadgets — built for dogs and cats showing signs of hip discomfort, stiff spine, or age-related slowing.</p>
+    </div>
+    <div class="grid-3">
+      <div class="prod-card reveal">
+        <div class="thumb">
+          <span class="badge">MOST POPULAR</span>
+          <img src="https://images.unsplash.com/photo-1592194996308-7b43878e84a6?auto=format&fit=crop&w=700&q=70" alt="The Total Mobility Ecosystem bundle: red light therapy wrap and orthopedic feeder for pets">
+        </div>
+        <div class="body">
+          <div class="name">The Total Mobility Ecosystem</div>
+          <div class="tagline">Feeder + Red-Light Wrap · Save 20%</div>
+          <div class="price-row"><span class="price">From $XXX</span><a href="pet-longevity-routine.html" class="btn btn-primary btn-sm">Shop Now</a></div>
+        </div>
+      </div>
+      <div class="prod-card reveal">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1587764379873-97837921fd44?auto=format&fit=crop&w=700&q=70" alt="Pet Red-Light Therapy Wrap for dogs and cats, 660nm and 850nm wavelengths">
+        </div>
+        <div class="body">
+          <div class="name">Pet Red-Light Therapy Wrap</div>
+          <div class="tagline">Deep cellular recovery</div>
+          <div class="price-row"><span class="price">From $XX</span><a href="pet-longevity-routine.html" class="btn btn-ghost btn-sm">View</a></div>
+        </div>
+      </div>
+      <div class="prod-card reveal">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1601979031925-424e53b6caaa?auto=format&fit=crop&w=700&q=70" alt="Orthopedic Pet Feeder with adjustable elevation for cervical spine support">
+        </div>
+        <div class="body">
+          <div class="name">Orthopedic Pet Feeder</div>
+          <div class="tagline">Ergonomic elevation &amp; tilt</div>
+          <div class="price-row"><span class="price">From $XX</span><a href="pet-longevity-routine.html" class="btn btn-ghost btn-sm">View</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SPEC / SCIENCE STRIP -->
+<section class="section-dark" id="human" style="padding:0;">
+  <div class="wrap" style="padding-top:80px;">
+    <div class="section-head">
+      <span class="eyebrow">FOR YOU</span>
+      <h2>Built on the wavelengths that matter.</h2>
+      <p>We don't do cheap gadgets. Every wrap uses medical-grade flexible LEDs at clinically studied wavelengths — the same specs tech-savvy buyers search for to confirm a red light device is legitimate.</p>
+    </div>
+  </div>
+  <div class="stat-strip">
+    <div class="stat"><div class="n">660nm</div><div class="l">Visible Red Light</div></div>
+    <div class="stat"><div class="n">850nm</div><div class="l">Near-Infrared Light</div></div>
+    <div class="stat"><div class="n">60-Day</div><div class="l">Risk-Free Trial</div></div>
+    <div class="stat"><div class="n">100%</div><div class="l">Non-Toxic, Pet-Safe</div></div>
+  </div>
+  <div class="wrap" style="padding:56px 0 88px;display:flex;justify-content:center;">
+    <a href="about-us.html" class="btn btn-light">Read the science behind Vertebrae →</a>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section-sage">
+  <div class="wrap">
+    <div class="section-head center">
+      <span class="eyebrow sage">REAL SPINES, REAL RESULTS</span>
+      <h2>Loved by pet parents (and their pets)</h2>
+    </div>
+    <div class="testi-track">
+      <div class="testi reveal">
+        <div class="stars">★★★★★</div>
+        <p>"My 11-year-old lab used to wince getting up from her bed. Two weeks into the wrap routine and she's initiating stairs again."</p>
+        <div class="who">— MEGAN R., VERIFIED BUYER</div>
+      </div>
+      <div class="testi reveal">
+        <div class="stars">★★★★★</div>
+        <p>"The feeder alone fixed my cat's hunching-over-the-bowl posture. Wish I'd bought it years ago."</p>
+        <div class="who">— DAVID T., VERIFIED BUYER</div>
+      </div>
+      <div class="testi reveal">
+        <div class="stars">★★★★★</div>
+        <p>"Ordered the human wrap for my own back and the pet bundle for my senior beagle at the same time. We both nap better now."</p>
+        <div class="who">— PRIYA S., VERIFIED BUYER</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="section-paper">
+  <div class="wrap">
+    <div class="newsletter">
+      <h3>Get 10% off your first order of structural support.</h3>
+      <form class="nform" onsubmit="event.preventDefault();this.querySelector('button').textContent='Thanks — check your inbox';">
+        <input type="email" placeholder="you@email.com" required>
+        <button type="submit">Join</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="logo" style="color:#F3EEE4;">THE VERTEBRAE CO.</div>
+        <p style="margin-top:14px;font-size:13.5px;color:rgba(243,238,228,.6);max-width:280px;">Premium, science-backed structural support for humans and the pets we love. Align your body. Protect their posture. Restore your movement.</p>
+      </div>
+      <div>
+        <h5>Shop</h5>
+        <a href="pet-longevity-routine.html">Pet Longevity Routine</a>
+        <a href="index.html#human">Human Recovery Wrap</a>
+        <a href="index.html#bundles">Bundles &amp; Save</a>
+      </div>
+      <div>
+        <h5>Company</h5>
+        <a href="about-us.html">Our Story</a>
+        <a href="#">Vet Advisory Board</a>
+        <a href="#">Press</a>
+      </div>
+      <div>
+        <h5>Support</h5>
+        <a href="pet-longevity-routine.html#faq">FAQ</a>
+        <a href="#">Shipping &amp; Returns</a>
+        <a href="#">60-Day Guarantee</a>
+      </div>
+      <div>
+        <h5>Follow</h5>
+        <a href="#">Instagram</a>
+        <a href="#">TikTok</a>
+        <a href="#">Pinterest</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 THE VERTEBRAE CO.</span>
+      <span>PRIVACY POLICY · TERMS OF SERVICE</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+const io = new IntersectionObserver((entries)=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.15});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
